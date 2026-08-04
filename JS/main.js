@@ -13,7 +13,7 @@ var meals = [
     difficulty: "Easy",
     category: "Italian",
     ratingsAverage: 4.8,
-    ratingsQuantity: 234,
+    ratingsQuantity: "(234 reviews)",
     ingredients: [
       "400g spaghetti pasta",
       "200g pancetta or guanciale, diced",
@@ -61,7 +61,7 @@ var meals = [
     difficulty: "Easy",
     category: "Seafood",
     ratingsAverage: 4.9,
-    ratingsQuantity: 187,
+    ratingsQuantity: "(187 reviews)",
     ingredients: [
       "2 salmon fillets (6oz each)",
       "3 tablespoons honey",
@@ -109,7 +109,7 @@ var meals = [
     difficulty: "Intermediate",
     category: "Asian",
     ratingsAverage: 4.7,
-    ratingsQuantity: 312,
+    ratingsQuantity: "(312 reviews)",
     ingredients: [
       "2 tablespoons green curry paste",
       "400ml coconut milk",
@@ -158,7 +158,7 @@ var meals = [
     difficulty: "Easy",
     category: "American",
     ratingsAverage: 4.6,
-    ratingsQuantity: 421,
+    ratingsQuantity: "(412 reviews)",
     ingredients: [
       "500g ground beef (80/20)",
       "4 burger buns",
@@ -206,7 +206,7 @@ var meals = [
     difficulty: "Easy",
     category: "Mediterranean",
     ratingsAverage: 4.5,
-    ratingsQuantity: 156,
+    ratingsQuantity: "(156 reviews)",
     ingredients: [
       "1 cup quinoa",
       "Cherry tomatoes, halved",
@@ -254,7 +254,7 @@ var meals = [
     difficulty: "Intermediate",
     category: "Asian",
     ratingsAverage: 4.7,
-    ratingsQuantity: 389,
+    ratingsQuantity: "(389 reviews)",
     ingredients: [
       "600g chicken breast, cubed",
       "1 cup plain yogurt",
@@ -302,7 +302,7 @@ var meals = [
     difficulty: "Intermediate",
     category: "Italian",
     ratingsAverage: 4.9,
-    ratingsQuantity: 512,
+    ratingsQuantity: "(512 reviews)",
     ingredients: [
       "300g pizza dough",
       "200g crushed tomatoes",
@@ -349,7 +349,7 @@ var meals = [
     difficulty: "Easy",
     category: "American",
     ratingsAverage: 4.6,
-    ratingsQuantity: 278,
+    ratingsQuantity: "(278 reviews)",
     ingredients: [
       "500g ground beef",
       "8 taco shells",
@@ -398,7 +398,7 @@ var meals = [
     difficulty: "Easy",
     category: "Mediterranean",
     ratingsAverage: 4.4,
-    ratingsQuantity: 198,
+    ratingsQuantity: "(198 reviews)",
     ingredients: [
       "1 large romaine lettuce",
       "1/2 cup Caesar dressing",
@@ -444,7 +444,7 @@ var meals = [
     difficulty: "Intermediate",
     category: "Asian",
     ratingsAverage: 4.8,
-    ratingsQuantity: 445,
+    ratingsQuantity: "(445 reviews)",
     ingredients: [
       "200g rice noodles",
       "200g shrimp, peeled",
@@ -492,7 +492,7 @@ var meals = [
     difficulty: "Intermediate",
     category: "Mediterranean",
     ratingsAverage: 4.7,
-    ratingsQuantity: 267,
+    ratingsQuantity: "(267 reviews)",
     ingredients: [
       "4 large onions, thinly sliced",
       "4 tablespoons butter",
@@ -539,7 +539,7 @@ var meals = [
     difficulty: "Easy",
     category: "Asian",
     ratingsAverage: 4.5,
-    ratingsQuantity: 324,
+    ratingsQuantity: "(324 reviews)",
     ingredients: [
       "500g chicken breast, sliced",
       "2 bell peppers, sliced",
@@ -587,7 +587,7 @@ var meals = [
     difficulty: "Intermediate",
     category: "Italian",
     ratingsAverage: 4.9,
-    ratingsQuantity: 478,
+    ratingsQuantity: "(478 reviews)",
     ingredients: [
       "12 lasagna sheets",
       "500g ground beef",
@@ -635,7 +635,7 @@ var meals = [
     difficulty: "Easy",
     category: "Seafood",
     ratingsAverage: 4.8,
-    ratingsQuantity: 356,
+    ratingsQuantity: "(356 reviews)",
     ingredients: [
       "400g large shrimp, peeled",
       "300g linguine pasta",
@@ -683,7 +683,7 @@ var meals = [
     difficulty: "Easy",
     category: "Asian",
     ratingsAverage: 4.6,
-    ratingsQuantity: 289,
+    ratingsQuantity: "(289 reviews)",
     ingredients: [
       "2 potatoes, cubed",
       "1 cauliflower, florets",
@@ -731,7 +731,7 @@ var meals = [
     difficulty: "Easy",
     category: "American",
     ratingsAverage: 4.7,
-    ratingsQuantity: 412,
+    ratingsQuantity: "(412 reviews)",
     ingredients: [
       "1kg pork shoulder",
       "1 cup BBQ sauce",
@@ -778,7 +778,7 @@ var meals = [
     difficulty: "Intermediate",
     category: "Mediterranean",
     ratingsAverage: 4.8,
-    ratingsQuantity: 234,
+    ratingsQuantity: "(234 reviews)",
     ingredients: [
       "3 large eggplants, sliced",
       "500g ground lamb",
@@ -826,7 +826,7 @@ var meals = [
     difficulty: "Easy",
     category: "Asian",
     ratingsAverage: 4.7,
-    ratingsQuantity: 367,
+    ratingsQuantity: "(367 reviews)",
     ingredients: [
       "400g chicken thighs, sliced",
       "1/2 cup teriyaki sauce",
@@ -873,7 +873,7 @@ var meals = [
     difficulty: "Easy",
     category: "Italian",
     ratingsAverage: 4.5,
-    ratingsQuantity: 189,
+    ratingsQuantity: "(189 reviews)",
     ingredients: [
       "1 ciabatta bread",
       "200g fresh mozzarella, sliced",
